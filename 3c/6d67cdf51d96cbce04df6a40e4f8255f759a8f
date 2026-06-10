@@ -1,0 +1,19 @@
+README.md
+  s_19162482af2d43::t_28e01390d686bc 61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.6",
+  "base_commit_sha": "3c6d67cdf51d96cbce04df6a40e4f8255f759a8f",
+  "prompts": {},
+  "sessions": {
+    "s_19162482af2d43": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6c813037-27e6-41bf-9c70-ec819244b926",
+        "model": "claude-fable-5"
+      },
+      "human_author": "Linus Sjöberg <linus.sjoberg@tradera.com>"
+    }
+  }
+}
